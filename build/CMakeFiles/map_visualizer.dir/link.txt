@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/map_visualizer.dir/main.cpp.o CMakeFiles/map_visualizer.dir/map.pb.cc.o -o map_visualizer  /usr/lib/x86_64-linux-gnu/libprotobuf.so -lsfml-graphics -lsfml-window -lsfml-system 
